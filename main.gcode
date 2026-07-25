@@ -25,5 +25,5 @@ G91 G28 Z0
 G90
 G91 G28 X0 Y0
 G90
-M30
+M30 ; stop program
 %
