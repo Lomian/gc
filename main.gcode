@@ -24,6 +24,6 @@ M05 ; stop the spindle
 G91 G28 Z0
 G90
 G91 G28 X0 Y0
-G90
+G90 ; absolute positioning
 M30 ; stop program
 %
